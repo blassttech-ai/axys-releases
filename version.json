@@ -1,6 +1,6 @@
 {
-  "version": "2.0.1",
-  "url": "https://github.com/blassttech-ai/axys-releases/releases/download/v2.0.1/SistemaVentas_Setup_v2.0.1.exe",
-  "sha256": "16cd4c396d2a9766b35128e628ca8a669127af46f78190c160c99318f3fe754a",
-  "notas": "Version inicial del canal de auto-actualizacion."
+  "version": "2.0.2",
+  "url": "https://github.com/blassttech-ai/axys-releases/releases/download/v2.0.2/SistemaVentas_Setup_v2.0.2.exe",
+  "sha256": "3312c6062c45eea1d942d068b254c3e05756d2f636f3b9402110f6b6751e4071",
+  "notas": "Release semilla con auto-actualizacion integrada (version unica, banners, instalador silencioso)."
 }
