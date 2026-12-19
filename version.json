@@ -1,6 +1,6 @@
 {
-  "version": "2.0.3",
-  "url": "https://github.com/blassttech-ai/axys-releases/releases/download/v2.0.3/SistemaVentas_Setup_v2.0.3.exe",
-  "sha256": "0cda643847c79abc24fa6e6d845e4f73cf6ad3b97f5353e101b1a0cebdf071e7",
-  "notas": "Rediseno de interfaz + alerta SAT FEL v2.1: aceptacion SAT, regla de 5 dias, frases NCRE/NDEB y auto-update mejorado"
+  "version": "2.0.4",
+  "url": "https://github.com/blassttech-ai/axys-releases/releases/download/v2.0.4/SistemaVentas_Setup_v2.0.4.exe",
+  "sha256": "2ff09b34cb90b6887df146e8fb3d74cc197bfad49ac1f4bebb34146cc3880fce",
+  "notas": "Corrige la auto-actualizacion: la app nueva reutilizaba el bundle _MEI de la version vieja al instalar en la misma ruta. Se resetea el entorno PyInstaller al relanzar. Incluye las mejoras de la v2.0.3 (rediseno UI + SAT FEL v2.1)."
 }
