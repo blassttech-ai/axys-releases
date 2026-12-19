@@ -1,6 +1,6 @@
 {
-  "version": "2.0.2",
-  "url": "https://github.com/blassttech-ai/axys-releases/releases/download/v2.0.2/SistemaVentas_Setup_v2.0.2.exe",
-  "sha256": "3312c6062c45eea1d942d068b254c3e05756d2f636f3b9402110f6b6751e4071",
-  "notas": "Release semilla con auto-actualizacion integrada (version unica, banners, instalador silencioso)."
+  "version": "2.0.3",
+  "url": "https://github.com/blassttech-ai/axys-releases/releases/download/v2.0.3/SistemaVentas_Setup_v2.0.3.exe",
+  "sha256": "0cda643847c79abc24fa6e6d845e4f73cf6ad3b97f5353e101b1a0cebdf071e7",
+  "notas": "Rediseno de interfaz + alerta SAT FEL v2.1: aceptacion SAT, regla de 5 dias, frases NCRE/NDEB y auto-update mejorado"
 }
